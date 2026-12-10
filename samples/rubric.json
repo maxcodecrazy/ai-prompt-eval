@@ -1,0 +1,21 @@
+{
+  "name": "lumen-0.4-status-note",
+  "checks": [
+    {
+      "id": "within-word-limit",
+      "type": "word_limit",
+      "max_words": 80
+    },
+    {
+      "id": "has-limits-section",
+      "type": "required_section",
+      "heading": "Limits"
+    },
+    {
+      "id": "four-change-bullets",
+      "type": "exact_bullet_count",
+      "section": "Changes",
+      "count": 4
+    }
+  ]
+}

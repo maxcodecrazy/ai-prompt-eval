@@ -1,0 +1,8 @@
+Write a release note for Lumen 0.4, a fictional static-site tool.
+
+The note must:
+- use 80 words or fewer
+- contain a Markdown section titled "Changes" with exactly four unordered bullets
+- contain a Markdown section titled "Limits"
+
+Describe only invented behavior. Do not mention real products.
